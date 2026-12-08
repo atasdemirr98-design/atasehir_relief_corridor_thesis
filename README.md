@@ -1,6 +1,6 @@
 # Earthquake Planning and Recovery Relief Corridors in Stricken Cities: Taking a Case Study of the Ataşehir District in Istanbul
 
-Master's thesis repository and project overview for *"Earthquake Planning and Recovery Relief Corridors in Stricken Cities: Taking a Case Study of the Ataşehir District in Istanbul", completed at **Università Iuav di Venezia* (Master's Degree in Urban Planning for Transition, Department of Architecture and Arts).
+Master's thesis repository and project overview for "Earthquake Planning and Recovery Relief Corridors in Stricken Cities: Taking a Case Study of the Ataşehir District in Istanbul", completed at **Università Iuav di Venezia** (Master's Degree in Urban Planning for Transition, Department of Architecture and Arts).
 
 * *Author:* Arife Nur Taşdemir (Student ID: 298275)
 * *Supervisor:* Prof. Francesco Musco
@@ -40,7 +40,7 @@ The research adopts a *Strategic Spatial Planning* approach using a *single-case
 ## Key Findings & Strategic Planning Framework (Ataşehir, Mw = 7.5)
 
 ### 1. Vulnerability & Risk Synthesis
-* *Structural Damage (Table 3):* Across all 17 neighborhoods under the Mw = 7.5 scenario, the estimates total *123 very badly damaged, **471 badly damaged, and **2,756 medium-damaged* buildings (highest very badly damaged counts in İçerenköy [23], Yenisahra [17], Barbaros [14], Küçükbakkalköy [13], and Kayışdağı [10]).
+* *Structural Damage (Table 3):* Across all 17 neighborhoods under the Mw = 7.5 scenario, the estimates total **123 very badly damaged**, **471 badly damaged**, and **2,756 medium-damaged** buildings (highest very badly damaged counts in İçerenköy [23], Yenisahra [17], Barbaros [14], Küçükbakkalköy [13], and Kayışdağı [10]).
 * *Healthcare & Temporary Shelter Demand (Tables 4–5):* Estimated *330 people requiring hospital treatment* and *14,702 households in need of temporary shelter* district-wide, concentrated particularly in İçerenköy, Kayışdağı, Küçükbakkalköy, and Barbaros.
 * *Road Closures & Secondary Hazards:* Potential road blockages are assessed by building height (1–4, 5–8, and 9–19 floors) and road lane capacity, alongside *secondary disaster risk zones (Sections A, B, and C)* linked to industrial areas, fuel stations, high population density, and sensitive facilities (fire, explosion, and hazardous gas release).
   
