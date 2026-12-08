@@ -70,5 +70,5 @@ A corridor *transect* across *7 urban textures* structures the spatial strategy 
 * Portfolio-18.png — Relief Corridor Master Plan and strategic pillars (Stages 3–4)
 * Portfolio-19.png — Transferability framework of relief corridors (Stage 4)
 
-  codebook.md — Definitions of repository files, scenario variables, risk indicators, and A1–A15 codes
+* codebook.md — Definitions of repository files, scenario variables, risk indicators, and A1–A15 codes
 
