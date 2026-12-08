@@ -62,7 +62,6 @@ A corridor *transect* across *7 urban textures* structures the spatial strategy 
 
 #### 3. Transferability of Relief Corridor Framework (Stage 4)
 ![Transferability Framework](Portfolio-19.png)
-## Suggested Repository Structure
 
 ## Repository Contents
 
