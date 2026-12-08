@@ -71,10 +71,4 @@ A corridor *transect* across *7 urban textures* structures the spatial strategy 
 * Portfolio-18.png — Relief Corridor Master Plan and strategic pillars (Stages 3–4)
 * Portfolio-19.png — Transferability framework of relief corridors (Stage 4)
   
-```text
-atasehir-relief-corridor-thesis/
-├── README.md                 # Project overview, methodology, and planning framework
-├── thesis/                   # Thesis PDF/text and figures (Figures 1–82, Tables 1–5)
-├── data/                     # Scenario tables, spatial layers, or metadata/codebook
-├── maps_and_diagrams/        # Analytical maps, transect drawings, Master Plan, and stakeholder map
-└── docs/                     # Supplementary notes or application work-sample summary
+
