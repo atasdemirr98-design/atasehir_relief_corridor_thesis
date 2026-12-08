@@ -46,15 +46,31 @@ The research adopts a *Strategic Spatial Planning* approach using a *single-case
   
 ### 2. Corridor Transect, Master Plan & Actions (A1–A15)
 A corridor *transect* across *7 urban textures* structures the spatial strategy and Master Plan around three pillars.
-* *RESILIENT (Infrastructure):* Actions A1–A10 covering critical facilities, geotechnical survey and building strengthening, new/earthquake/anti-disaster green spaces, secondary relief routes and road/signage/two-level lighting improvements, and assembly/shelter areas.
+* *RESILIENT (Infrastructure):* Actions A1–A10 cover critical facilities, geotechnical survey and building strengthening, new/earthquake/anti-disaster green spaces, secondary relief routes and road/signage/two-level lighting improvements, and assembly/shelter areas.
 * *PROTECT (Population & Health):* Actions A11, A12, and A15 focusing on calming/health-supportive landscape design, first-aid areas, and healthcare facility improvements.
 * *PRECAUTION (Secondary Disaster Risk):* Actions A13 and A14 addressing early gas-leak warning systems at fuel stations and buffer zones between industrial and residential areas.
 * *Governance & Stakeholders:* Maps primary, secondary, and tertiary stakeholders across public institutions (IMM, ATM, MEUPCC, IEUPPD, DEMA/AFAD, UKOME, ACC), universities/research (İTÜ, BU, KOERİ), NGOs/psychological support (EEA, IPC, AP), and local actors (LGN, DAF, LCF, LFD, LHC).
 
 ---
+### Visual Portfolio & Spatial Outputs
 
+#### 1. Urban Current State & Vulnerability Analysis (Stage 1)
+![Urban and Vulnerability Analysis](Portfolio-16.png)
+
+#### 2. Relief Corridor Master Plan & Strategic Pillars (Stages 3–4)
+![Relief Corridor Master Plan](Portfolio-18.png)
+
+#### 3. Transferability of Relief Corridor Framework (Stage 4)
+![Transferability Framework](Portfolio-19.png)
 ## Suggested Repository Structure
 
+## Repository Contents
+
+* README.md — Project overview, methodology, and planning framework
+* Portfolio-16.png — Urban current state and vulnerability analysis maps (Stage 1)
+* Portfolio-18.png — Relief Corridor Master Plan and strategic pillars (Stages 3–4)
+* Portfolio-19.png — Transferability framework of relief corridors (Stage 4)
+  
 ```text
 atasehir-relief-corridor-thesis/
 ├── README.md                 # Project overview, methodology, and planning framework
