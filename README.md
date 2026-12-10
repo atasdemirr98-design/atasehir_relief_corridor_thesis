@@ -1,6 +1,6 @@
 # Earthquake Planning and Recovery Relief Corridors in Stricken Cities: Taking a Case Study of the Ataşehir District in Istanbul
 
-Master's thesis repository and project overview for "Earthquake Planning and Recovery Relief Corridors in Stricken Cities: Taking a Case Study of the Ataşehir District in Istanbul", completed at **Università Iuav di Venezia** (Master's Degree in Urban Planning for Transition, Department of Architecture and Arts).
+Master's thesis repository and project overview for "Earthquake Planning and Recovery Relief Corridors in Stricken Cities: Taking a Case Study of the Ataşehir District in Istanbul", completed at **Università Iuav di Venezia** (Master's Degree in Urban Planning for Transition, Department of Design Cultures).
 
 * *Author:* Arife Nur Taşdemir 
 * *Supervisor:* Prof. Francesco Musco
