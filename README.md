@@ -63,6 +63,14 @@ A corridor *transect* across *7 urban textures* structures the spatial strategy 
 #### 3. Transferability of Relief Corridor Framework (Stage 4)
 ![Transferability Framework](Portfolio-19.png)
 
+## Thesis & Citation
+
+Full thesis (Università Iuav di Venezia institutional repository):
+https://unitesi.iuav.it/handle/20.500.12609/5447
+
+*Suggested citation:*
+Taşdemir, A. N. (YEAR). Earthquake Planning and Recovery Relief Corridors in Stricken Cities: Taking a Case Study of the Ataşehir District in Istanbul [Master's thesis, Università Iuav di Venezia]. Supervisor: F. Musco. https://unitesi.iuav.it/handle/20.500.12609/5447
+
 ## Repository Contents
 
 * README.md — Project overview, methodology, and planning framework
@@ -71,4 +79,36 @@ A corridor *transect* across *7 urban textures* structures the spatial strategy 
 * Portfolio-19.png — Transferability framework of relief corridors (Stage 4)
 
 * codebook.md — Definitions of repository files, scenario variables, risk indicators, and A1–A15 codes
+
+* ## Abbreviations
+
+Stakeholder codes follow the Master Plan action matrix and Stakeholder Map (thesis Section 4.6, Figure 79).
+
+| Code | Meaning |
+| :--- | :--- |
+| IMM | Istanbul Metropolitan Municipality (İBB) |
+| ATM | Ataşehir Municipality |
+| MEUPCC | Ministry of Environment, Urbanization and Climate Change |
+| IEUPPD | Istanbul Environment and Urban Planning Provincial Directorate |
+| DEMA / AFAD | Disaster and Emergency Management Authority |
+| UKOME | Transportation Coordination Center |
+| ACC | Ataşehir City Council |
+| EEA | Ecology and Environment Association |
+| IPC | Istanbul Psychology Center |
+| AP | Ataşehir Psychology (Center) |
+| LGN | Local Gardens and Nurseries |
+| DAF | Design and Architecture Firms |
+| LCF | Local Construction Firms |
+| LFD | Local Fire Department |
+| LHC | Local Healthcare Centers |
+| İTÜ | Istanbul Technical University |
+| BU | Boğaziçi University |
+| KOERİ | Kandilli Observatory and Earthquake Research Institute |
+| NESAP-2023 | National Earthquake Strategy and Action Plan 2012–2023 |
+| TAMP | Turkish Disaster Response Plan |
+| EMPI / İMP | Earthquake Master Plan of Istanbul (İstanbul Deprem Master Planı) |
+| DEZİM | IMM Earthquake and Ground Investigation Directorate |
+| ELER | Earthquake Loss Estimation Routine |
+| Mw | Moment magnitude |
+| A1–A15 | Master Plan action codes (see codebook.md) |
 
