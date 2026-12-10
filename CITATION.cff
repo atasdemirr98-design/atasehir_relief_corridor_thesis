@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Earthquake Planning and Recovery Relief Corridors in Stricken Cities: Taking a Case Study of the Ataşehir District in Istanbul"
+type: thesis
+authors:
+  - family-names: "Taşdemir"
+    given-names: "Arife Nur"
+date-released: "2024-12-13"
+url: "https://hdl.handle.net/20.500.12609/5447"
+repository-code: "https://github.com/atasdemirr98-design/atasehir_relief_corridor_thesis"
