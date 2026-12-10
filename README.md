@@ -35,6 +35,66 @@ The research adopts a *Strategic Spatial Planning* approach using a *single-case
 * *Chapter 4 — Case Study Analysis: Ataşehir District in Istanbul:* District profile, population and age structure (including vulnerable groups such as children and 65+), current land use, mobility/public transit/pedestrian networks, green areas, landmarks, and building stock characteristics (year, height, structural material).
 * *Chapter 5 — Conclusions: Lessons Learned and Transferability:* Linear spatial planning and relief corridors, evaluation of the Ataşehir corridor design, core design elements and principles, applicability across urban typologies (compact historical, modern metropolis, post-industrial, and small cities/towns), and answers to research questions.
 
+Data Sources, Availability & Reproducibility
+
+1. Data Sources and Provenance
+
+The spatial and statistical analysis draws upon multiple institutional, technical, and planning-related sources. The principal source categories include:
+
+Dataset / Information	Source
+Earthquake damage estimates and scenario-based building damage assessments	Istanbul Metropolitan Municipality (İBB) and KOERİ-related studies
+Building stock characteristics (construction year, building height, structural material)	Municipal and institutional urban datasets
+Population and demographic characteristics	Official statistical and municipal sources
+Road networks and transportation infrastructure	Municipal and urban planning datasets
+Healthcare facilities and emergency assembly areas	Relevant municipal and institutional sources
+Land use, green spaces and open spaces	Urban planning documents and spatial datasets
+Secondary hazard information	Istanbul earthquake and disaster planning studies
+
+Note: Institutional references identify the sources consulted in the research. They do not necessarily indicate that all original datasets are redistributed in this repository.
+
+2. Data Availability and Access Conditions
+
+This repository currently provides selected PNG-format maps and visual outputs, together with the project documentation and codebook.
+
+Original QGIS project files, editable geospatial layers, and underlying institutional datasets are not included in the public repository.
+
+Some datasets, particularly building damage estimates and building inventory information, are subject to institutional data availability and access conditions.
+
+Researchers seeking to obtain the original datasets should consult the relevant institutions and their official data-sharing policies.
+
+The repository therefore serves primarily as a documentation and visual reference for the research framework rather than a fully reproducible geospatial data package.
+
+3. Coordinate Reference System (CRS)
+
+The spatial datasets were processed in QGIS using the coordinate reference system associated with the original project.
+
+* CRS: [WGS 84 / UTM zone 35N]
+* - *EPSG Code:* EPSG:32635
+- *Coordinate System:* Projected Coordinate System
+- *Study Area:* Ataşehir District, Istanbul, Türkiye.
+
+The original QGIS project and editable spatial layers are not currently included in this repository.
+
+4. Analytical Workflow and Methodological Transparency
+
+The research follows a Strategic Spatial Planning approach and combines urban vulnerability assessment, earthquake scenario analysis, infrastructure assessment, and spatial planning principles.
+
+The analytical workflow includes:
+
+1. Collection and review of institutional, statistical, and planning-related data.
+2. Assessment of building stock characteristics and earthquake-related damage estimates.
+3. Identification of vulnerable populations, critical facilities, and emergency-related infrastructure.
+4. Analysis of road networks, accessibility constraints, and potential secondary hazards.
+5. Development of a multi-linear Relief Corridor framework.
+6. Formulation of strategic planning actions (A1–A15) and spatial design recommendations.
+
+The maps included in this repository represent selected outputs of the research. Detailed assumptions, analytical decisions, and supporting references are documented in the full master’s thesis.
+
+5. Reproducibility Limitations
+
+Full computational reproducibility is currently limited by the absence of the original QGIS project, editable geospatial datasets, and certain institutionally sourced data.
+
+Nevertheless, the thesis and repository documentation provide the research context, analytical framework, principal assumptions, and selected spatial outputs to support academic review and methodological understanding.
 ---
 
 ## Key Findings & Strategic Planning Framework (Ataşehir, Mw = 7.5)
