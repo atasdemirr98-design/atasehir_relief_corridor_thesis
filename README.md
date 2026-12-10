@@ -66,10 +66,9 @@ A corridor *transect* across *7 urban textures* structures the spatial strategy 
 ## Thesis & Citation
 
 Full thesis (Università Iuav di Venezia institutional repository):
-https://unitesi.iuav.it/handle/20.500.12609/5447
-
+https://hdl.handle.net/20.500.12609/5447
 *Suggested citation:*
-Taşdemir, A. N. (YEAR). Earthquake Planning and Recovery Relief Corridors in Stricken Cities: Taking a Case Study of the Ataşehir District in Istanbul [Master's thesis, Università Iuav di Venezia]. Supervisor: F. Musco. https://unitesi.iuav.it/handle/20.500.12609/5447
+Taşdemir, A. N. (2024). Earthquake Planning and Recovery Relief Corridors in Stricken Cities: Taking a Case Study of the Ataşehir District in Istanbul [Master's thesis, Università Iuav di Venezia]. Supervisor: F. Musco. https://hdl.handle.net/20.500.12609/5447
 
 ## Repository Contents
 
@@ -82,7 +81,7 @@ Taşdemir, A. N. (YEAR). Earthquake Planning and Recovery Relief Corridors in St
 
 * ## Abbreviations
 
-Stakeholder codes follow the Master Plan action matrix and Stakeholder Map (thesis Section 4.6, Figure 79).
+Stakeholder codes follow the Master Plan action matrix and Stakeholder Map (thesis Section).
 
 | Code | Meaning |
 | :--- | :--- |
