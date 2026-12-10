@@ -2,7 +2,7 @@
 
 Master's thesis repository and project overview for "Earthquake Planning and Recovery Relief Corridors in Stricken Cities: Taking a Case Study of the Ataşehir District in Istanbul", completed at **Università Iuav di Venezia** (Master's Degree in Urban Planning for Transition, Department of Architecture and Arts).
 
-* *Author:* Arife Nur Taşdemir (Student ID: 298275)
+* *Author:* Arife Nur Taşdemir 
 * *Supervisor:* Prof. Francesco Musco
 * *Study Area:* Ataşehir District, Anatolian Side, Istanbul, Türkiye (25.84 sq. km / 2,520 ha; 17 neighborhoods)
 * *Scenario & Core Concept:* Deterministic *Mw = 7.5* Istanbul earthquake scenario and multi-linear *Relief Corridor* strategic spatial planning framework
